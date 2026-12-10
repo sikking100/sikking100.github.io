@@ -4,7 +4,7 @@ title: Grocee
 description: Mobile application market place called Grocee
 img: assets/img/project2/6.webp
 importance: 2
-category: work
+category: grocee
 ---
 
 This application developed by a team and i'm one of the crew.  My specific job in this application is to develop an application that can be use for buying various items by the application. This application also use e-Wallet if you want to do the transaction by digital.

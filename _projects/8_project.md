@@ -4,7 +4,7 @@ title: In-Box
 description: Mobile application for e-commerce
 img: assets/img/project8/1.jpg
 importance: 1
-category: work
+category: inbox
 ---
 
 E-Commerce Application made using flutter framework

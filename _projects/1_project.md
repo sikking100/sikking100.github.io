@@ -4,7 +4,7 @@ title: Grocee Kurir
 description: Mobile application for driver in Grocee market place
 img: assets/img/project1/0.webp
 importance: 1
-category: work
+category: grocee
 ---
 
 This application developed by a team and i'm one of the crew.  My specific job in this application is to develop an application that can be use for send the order that the customer ordered and to update the location of the driver so the system can choose whoose the nearest driver from the customer.

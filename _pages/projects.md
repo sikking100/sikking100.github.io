@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: My projects.
 nav: true
 nav_order: 2
-display_categories: [pilipilih, work, sipd]
+display_categories: [website, freelance, pilipilih, grocee, inbox, sipd]
 horizontal: false
 ---
 

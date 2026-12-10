@@ -4,7 +4,7 @@ title: JHK Imam
 description: Mobile application for pries to give a consultation for people by online
 img: assets/img/project3/0.webp
 importance: 3
-category: work
+category: grocee
 ---
 
 This application developed by a team and i'm one of the crew.  My specific job in this application is to develop an application that can be use priest to do a communication to people.  This application can make a post or comment to a post that made by people. This application can accept a consultation based on a requested schedule by customer.

@@ -1,66 +1,31 @@
 ---
 layout: page
-title: Into You
-description: Mobile application for chat analysis
-img: assets/img/project9/10.jpg
+title: AI-Powered Consumer Mobile App
+description: Cross-platform mobile application featuring generative AI integration, privacy-first local data processing, and subscription management
+img: assets/img/cover_abstract.jpeg
 importance: 1
-category: work
+category: freelance
 ---
+
+> **Note:** Due to a Non-Disclosure Agreement (NDA), the application name, client identity, and visual screenshots are omitted. Below is an overview of the core engineering architecture and technical contributions.
 
 ## Key Contributions
 
-- Developed WhatsApp chat import and parsing features supporting `.txt` and `.zip` exports, handling variations in message and date formats.
-- Created communication analysis features covering:
-  - Message balance
-  - Conversation initiation
-  - Activity over time
-  - Frequently used words and emojis
-  - Relationship patterns
-- Integrated AI-powered insights and recommendations using **Firebase AI and Gemini**, with Firebase Remote Config for model configuration.
-- Integrated Firebase services, including:
-  - Firebase Authentication
-  - Cloud Firestore
-  - Firebase Storage
-  - Firebase Analytics
-  - Firebase Crashlytics
-  - Firebase Remote Config
-  - Firebase Cloud Functions
-  - Firebase App Check
-- Implemented account and subscription flows, including Google and Apple Sign-In, account management, and in-app purchases through RevenueCat.
-- Built application state management and navigation using Riverpod, Hooks Riverpod, and GoRouter.
-- Developed supporting features such as local notifications, notification history with Sembast, user feedback, account deletion, and usage analytics.
-- Implemented privacy-focused data handling. Raw chat data is processed in memory, while structured analysis results are saved.
-- Added automated tests for services and view models, covering WhatsApp parsing, subscriptions, authentication, local storage, and analysis results.
-
-Below is the screenshot of the application
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/project9/10.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/project9/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/project9/13.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/project9/12.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Screenshot of the application
-</div>
+- **File Parsing & Privacy-First Processing:** Built local file import and parsing workflows supporting compressed and plain-text data formats, implementing privacy-conscious in-memory processing so raw user data is never persisted on external servers.
+- **Generative AI Integration:** Integrated **Firebase AI and Gemini** to deliver automated, context-aware insights and recommendations, utilizing Firebase Remote Config for dynamic model configuration and prompt tuning.
+- **Cloud Backend & Security:** Implemented end-to-end Firebase infrastructure, including Firebase Authentication (Google & Apple Sign-In), Cloud Firestore, Firebase Storage, Cloud Functions, and Firebase App Check.
+- **Monetization & Subscriptions:** Built complete in-app purchase and subscription lifecycles using **RevenueCat**, handling entitlements, cross-device purchase restoration, and account management flows.
+- **Clean Architecture & State Management:** Structured maintainable client-side layers using **Riverpod**, **Hooks Riverpod**, and typed routing with **GoRouter**.
+- **Local Persistence & Engagement:** Developed scheduled local notifications, notification history storage using **Sembast**, in-app user feedback flows, and compliant account deletion mechanisms.
+- **Diagnostics & Automated Testing:** Instrumented production monitoring with Firebase Analytics and Crashlytics, and wrote comprehensive automated unit and service tests covering data parsing, authentication, subscriptions, and local storage.
 
 ## Skills & Technologies
 
-- **Mobile Development:** Flutter, Dart, iOS Development
+- **Mobile Development:** Flutter, Dart, iOS & Android Development
 - **State Management & Navigation:** Riverpod, Hooks Riverpod, GoRouter
 - **Backend & Cloud Services:** Firebase, Cloud Firestore, Firebase Authentication, Firebase Storage, Cloud Functions
 - **AI Integration:** Gemini, Firebase AI
-- **Analytics & Monitoring:** Firebase Analytics, Crashlytics, Firebase Remote Config, App Check
+- **Analytics & Security:** Firebase Analytics, Crashlytics, Firebase Remote Config, App Check
 - **Payments:** RevenueCat, In-App Purchases
 - **Local Storage:** Sembast
-- **Other Skills:** API Integration, File Processing, Mobile App Testing
+- **Engineering Practices:** Privacy-First Architecture, File Processing, REST/API Integration, Automated Testing
