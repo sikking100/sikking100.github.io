@@ -10,9 +10,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Into You | Sigit Hadi Prawira</title>
+    <title>AI-Powered Consumer Mobile App | Sigit Hadi Prawira</title>
     <meta name="author" content="Sigit Hadi Prawira">
-    <meta name="description" content="Mobile application for chat analysis">
+    <meta name="description" content="Cross-platform mobile application featuring generative AI integration, privacy-first local data processing, and subscription management">
     <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website">
 
 
@@ -116,131 +116,39 @@
         <div class="post">
 
           <header class="post-header">
-            <h1 class="post-title">Into You</h1>
-            <p class="post-description">Mobile application for chat analysis</p>
+            <h1 class="post-title">AI-Powered Consumer Mobile App</h1>
+            <p class="post-description">Cross-platform mobile application featuring generative AI integration, privacy-first local data processing, and subscription management</p>
           </header>
 
           <article>
-            <h2 id="key-contributions">Key Contributions</h2>
+            <blockquote>
+  <p><strong>Note:</strong> Due to a Non-Disclosure Agreement (NDA), the application name, client identity, and visual screenshots are omitted. Below is an overview of the core engineering architecture and technical contributions.</p>
+</blockquote>
+
+<h2 id="key-contributions">Key Contributions</h2>
 
 <ul>
-  <li>Developed WhatsApp chat import and parsing features supporting <code class="language-plaintext highlighter-rouge">.txt</code> and <code class="language-plaintext highlighter-rouge">.zip</code> exports, handling variations in message and date formats.</li>
-  <li>Created communication analysis features covering:
-    <ul>
-      <li>Message balance</li>
-      <li>Conversation initiation</li>
-      <li>Activity over time</li>
-      <li>Frequently used words and emojis</li>
-      <li>Relationship patterns</li>
-    </ul>
-  </li>
-  <li>Integrated AI-powered insights and recommendations using <strong>Firebase AI and Gemini</strong>, with Firebase Remote Config for model configuration.</li>
-  <li>Integrated Firebase services, including:
-    <ul>
-      <li>Firebase Authentication</li>
-      <li>Cloud Firestore</li>
-      <li>Firebase Storage</li>
-      <li>Firebase Analytics</li>
-      <li>Firebase Crashlytics</li>
-      <li>Firebase Remote Config</li>
-      <li>Firebase Cloud Functions</li>
-      <li>Firebase App Check</li>
-    </ul>
-  </li>
-  <li>Implemented account and subscription flows, including Google and Apple Sign-In, account management, and in-app purchases through RevenueCat.</li>
-  <li>Built application state management and navigation using Riverpod, Hooks Riverpod, and GoRouter.</li>
-  <li>Developed supporting features such as local notifications, notification history with Sembast, user feedback, account deletion, and usage analytics.</li>
-  <li>Implemented privacy-focused data handling. Raw chat data is processed in memory, while structured analysis results are saved.</li>
-  <li>Added automated tests for services and view models, covering WhatsApp parsing, subscriptions, authentication, local storage, and analysis results.</li>
+  <li>
+<strong>File Parsing &amp; Privacy-First Processing:</strong> Built local file import and parsing workflows supporting compressed and plain-text data formats, implementing privacy-conscious in-memory processing so raw user data is never persisted on external servers.</li>
+  <li>
+<strong>Generative AI Integration:</strong> Integrated <strong>Firebase AI and Gemini</strong> to deliver automated, context-aware insights and recommendations, utilizing Firebase Remote Config for dynamic model configuration and prompt tuning.</li>
+  <li>
+<strong>Cloud Backend &amp; Security:</strong> Implemented end-to-end Firebase infrastructure, including Firebase Authentication (Google &amp; Apple Sign-In), Cloud Firestore, Firebase Storage, Cloud Functions, and Firebase App Check.</li>
+  <li>
+<strong>Monetization &amp; Subscriptions:</strong> Built complete in-app purchase and subscription lifecycles using <strong>RevenueCat</strong>, handling entitlements, cross-device purchase restoration, and account management flows.</li>
+  <li>
+<strong>Clean Architecture &amp; State Management:</strong> Structured maintainable client-side layers using <strong>Riverpod</strong>, <strong>Hooks Riverpod</strong>, and typed routing with <strong>GoRouter</strong>.</li>
+  <li>
+<strong>Local Persistence &amp; Engagement:</strong> Developed scheduled local notifications, notification history storage using <strong>Sembast</strong>, in-app user feedback flows, and compliant account deletion mechanisms.</li>
+  <li>
+<strong>Diagnostics &amp; Automated Testing:</strong> Instrumented production monitoring with Firebase Analytics and Crashlytics, and wrote comprehensive automated unit and service tests covering data parsing, authentication, subscriptions, and local storage.</li>
 </ul>
-
-<p>Below is the screenshot of the application</p>
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        <figure>
-
-  <picture>
-    
-    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/project9/10-480.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/project9/10-800.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/project9/10-1400.webp"></source>
-    
-
-    <!-- Fallback to the original file -->
-    <img src="/assets/img/project9/10.jpg" class="img-fluid rounded z-depth-1" width="auto" height="auto" title="example image" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-
-  </picture>
-
-</figure>
-
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        <figure>
-
-  <picture>
-    
-    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/project9/11-480.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/project9/11-800.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/project9/11-1400.webp"></source>
-    
-
-    <!-- Fallback to the original file -->
-    <img src="/assets/img/project9/11.jpg" class="img-fluid rounded z-depth-1" width="auto" height="auto" title="example image" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-
-  </picture>
-
-</figure>
-
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        <figure>
-
-  <picture>
-    
-    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/project9/13-480.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/project9/13-800.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/project9/13-1400.webp"></source>
-    
-
-    <!-- Fallback to the original file -->
-    <img src="/assets/img/project9/13.jpg" class="img-fluid rounded z-depth-1" width="auto" height="auto" title="example image" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-
-  </picture>
-
-</figure>
-
-    </div>
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        <figure>
-
-  <picture>
-    
-    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/project9/12-480.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/project9/12-800.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/project9/12-1400.webp"></source>
-    
-
-    <!-- Fallback to the original file -->
-    <img src="/assets/img/project9/12.jpg" class="img-fluid rounded z-depth-1" width="auto" height="auto" title="example image" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-
-  </picture>
-
-</figure>
-
-    </div>
-</div>
-<div class="caption">
-    Screenshot of the application
-</div>
 
 <h2 id="skills--technologies">Skills &amp; Technologies</h2>
 
 <ul>
   <li>
-<strong>Mobile Development:</strong> Flutter, Dart, iOS Development</li>
+<strong>Mobile Development:</strong> Flutter, Dart, iOS &amp; Android Development</li>
   <li>
 <strong>State Management &amp; Navigation:</strong> Riverpod, Hooks Riverpod, GoRouter</li>
   <li>
@@ -248,13 +156,13 @@
   <li>
 <strong>AI Integration:</strong> Gemini, Firebase AI</li>
   <li>
-<strong>Analytics &amp; Monitoring:</strong> Firebase Analytics, Crashlytics, Firebase Remote Config, App Check</li>
+<strong>Analytics &amp; Security:</strong> Firebase Analytics, Crashlytics, Firebase Remote Config, App Check</li>
   <li>
 <strong>Payments:</strong> RevenueCat, In-App Purchases</li>
   <li>
 <strong>Local Storage:</strong> Sembast</li>
   <li>
-<strong>Other Skills:</strong> API Integration, File Processing, Mobile App Testing</li>
+<strong>Engineering Practices:</strong> Privacy-First Architecture, File Processing, REST/API Integration, Automated Testing</li>
 </ul>
 
           </article>
